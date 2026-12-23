@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.lock
+*_log.txt
+worker_logs*/
+section9_results/
+# run records live on Zenodo, not here
+agrnu_*/runs/
+agrnu_*/code/
+agrnu_*/env/
+agrnu_*/manifest.csv
+agrnu_*/results/*.csv
+agrnu_*/results/*.md
+agrnu_*/results/figures/
+paper_figures/*/
+!paper_figures/scripts/
+# never released
+agrnu_*/private/
+agrnu_*/practice/
+agrnu_*/data/
+agrnu_*/superseded/
+agrnu_morph_smoke/
