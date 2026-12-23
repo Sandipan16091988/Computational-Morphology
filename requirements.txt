@@ -1,0 +1,9 @@
+# versions that trained the paper's runs (Python 3.12.7, CPU only); the analysis versions are in requirements-analysis.txt
+torch==2.13.0
+torchvision==0.28.0
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+psutil==7.2.0

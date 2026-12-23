@@ -1,5 +1,3 @@
-# Computational-Morphology
-Public Repo for My Computational Morphology Paper
 # Computational Morphology: Learned Activation Shapes Record How a Network Was Trained
 
 Code for the paper of the same title (Sandipan Datta, 2026) [paper DOI].
