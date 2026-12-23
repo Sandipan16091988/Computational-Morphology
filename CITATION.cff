@@ -1,4 +1,3 @@
-# Add repository-code (the GitHub URL) and doi (the Zenodo code DOI) once they exist.
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "Computational Morphology: Learned Activation Shapes Record How a Network Was Trained (code)"
@@ -6,10 +5,21 @@ type: software
 authors:
   - family-names: Datta
     given-names: Sandipan
+    affiliation: "Independent researcher"
 version: 1.0.0
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25557837
+repository-code: "https://github.com/Sandipan16091988/Computational-Morphology"
 license: MIT
 keywords:
   - learnable activation functions
   - AGRNU
   - shape census
   - training provenance
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25557837
+    description: "Code, version 1.0.0 (Zenodo)"
+  - type: doi
+    value: 10.5281/zenodo.25557987
+    description: "Run records of all 560 runs (Zenodo)"

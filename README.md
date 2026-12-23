@@ -1,7 +1,8 @@
 # Computational Morphology: Learned Activation Shapes Record How a Network Was Trained
 
-Code for the paper of the same title (Sandipan Datta, 2026) [paper DOI].
-The run records of all 560 runs are on Zenodo [data DOI]; this code is archived on Zenodo [code DOI].
+Code for the paper of the same title (Sandipan Datta, 2026; paper forthcoming).
+The run records of all 560 runs are on Zenodo (https://doi.org/10.5281/zenodo.25557987); this code is archived on Zenodo
+(https://doi.org/10.5281/zenodo.25557837, version 1.0.0).
 
 AGRNU is a learnable activation with seven parameters per unit. The paper trains small networks with it and reads the
 mix of curve shapes its units learn (the shape census) as a record of how each network was trained.
@@ -34,7 +35,7 @@ The training scripts write their plan before the first run. The analysis scripts
 1. Install Python 3.12 and the packages in `requirements-analysis.txt`, the versions that made the paper's tables
    (`requirements.txt` holds the training environment). Under the training environment's older scikit-learn, one
    correlation in `confound_checks_tests.csv` differs in the 16th decimal place.
-2. Download the run records from Zenodo [data DOI] and unzip each archive into this folder, so that `agrnu_morph/`,
+2. Download the run records from Zenodo (https://doi.org/10.5281/zenodo.25557987) and unzip each archive into this folder, so that `agrnu_morph/`,
    `agrnu_cross_arch/`, `agrnu_lr_confound/` and `agrnu_followup_gelu_fourwave/` sit beside the scripts.
 3. Run an analysis script, for example `python section9_scores.py .`. Each script's header lists its options;
    `--archive` points at this folder.
